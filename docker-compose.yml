@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:16
+    container_name: dialer-db
+    environment:
+      POSTGRES_USER: support
+      POSTGRES_PASSWORD: support
+      POSTGRES_DB: dialer
+      TZ: Europe/London
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./db:/db:ro
