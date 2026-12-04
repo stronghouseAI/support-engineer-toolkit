@@ -33,9 +33,10 @@ Everything here is my own work, done against a practice PostgreSQL database, a m
 **With Docker:**
 ```bash
 docker compose up -d
-./scripts/setup_db.sh          # loads schema + seed data
-psql -h localhost -U support -d dialer   # password: support
+./scripts/setup_db.sh                          # loads schema + seed data
+docker exec -it dialer-db psql -U support -d dialer   # opens psql inside the container, no install needed
 ```
+Postgres runs entirely inside Docker, so there's nothing else to install. If you want `psql` on your own machine too (handy, not required): `sudo apt install postgresql-client`, then `psql -h localhost -U support -d dialer` (password: `support`).
 
 **With Postgres already installed (e.g. on Ubuntu):**
 ```bash
