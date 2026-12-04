@@ -3,8 +3,8 @@
 -- For each question: the query, then the result as a comment, then (optionally) a note on what I learned.
 
 -- Q1. Customer count / customers with no email
-
-
+315 customer count. 33 with no email.
+ 
 -- Q2. Active campaigns
 
 
