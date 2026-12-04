@@ -3,6 +3,20 @@
 -- For each question: the query, then the result as a comment, then (optionally) a note on what I learned.
 
 -- Q1. Customer count / customers with no email
+dialer=# SELECT count(*) FROM customers WHERE email IS NULL;
+ count 
+-------
+    33
+(1 row)
+
+dialer=# SELECT count(*) FROM customers;
+ count 
+-------
+   315
+(1 row)
+
+dialer=# 
+
 
 
 -- Q2. Active campaigns
