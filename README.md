@@ -36,7 +36,7 @@ docker compose up -d
 ./scripts/setup_db.sh                          # loads schema + seed data
 docker exec -it dialer-db psql -U support -d dialer   # opens psql inside the container, no install needed
 ```
-Postgres runs entirely inside Docker, so there's nothing else to install. If you want `psql` on your own machine too (handy, not required): `sudo apt install postgresql-client`, then `psql -h localhost -U support -d dialer` (password: `support`).
+Postgres runs entirely inside Docker, so there's nothing else to install. If you want `psql` on your own machine too (handy, not required): `sudo apt install postgresql-client`, then `psql -h localhost -p 5433 -U support -d dialer` (password: `support`).
 
 **With Postgres already installed (e.g. on Ubuntu):**
 ```bash

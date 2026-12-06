@@ -8,6 +8,6 @@ services:
       POSTGRES_DB: dialer
       TZ: Europe/London
     ports:
-      - "5432:5432"
+      - "5433:5432"   # 5433 on your machine, so it never clashes with a locally installed Postgres
     volumes:
       - ./db:/db:ro
