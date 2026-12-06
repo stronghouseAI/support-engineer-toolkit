@@ -18,7 +18,7 @@ Everything here is my own work, done against a practice PostgreSQL database, a m
 
 ## Progress
 
-- [ ] Day 1 – SQL basics (10 queries, written by hand)
+- [ x] Day 1 – SQL basics (10 queries, written by hand)
 - [ ] Day 2 – SQL investigations (6 support scenarios)
 - [ ] Day 3 – APIs and webhooks (mock CRM API + curl)
 - [ ] Day 4 – Reading code (8 buggy scripts reviewed)
